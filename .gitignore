@@ -1,0 +1,19 @@
+# Maven
+target/
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database credentials
+application.properties
+.env
